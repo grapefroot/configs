@@ -29,11 +29,11 @@
         "spectrum": "spectrum"
       },
       "locked": {
-        "lastModified": 1796148669,
-        "narHash": "sha256-fFQUHk4pH4UgU3KfdW5+FxER3kft7UjLhJDoO3Me0RA=",
+        "lastModified": 1797352853,
+        "narHash": "sha256-z6iS3gawT+X1deq0xGuvsC/CPSCrfWxQ0pFCUDlQHuU=",
         "owner": "microvm-nix",
         "repo": "microvm.nix",
-        "rev": "b3d2faec8b67921d5ddbd424c52bef040f5d17d7",
+        "rev": "c6b40aba8af7524390a4010e403786e6215ac9e6",
         "type": "github"
       },
       "original": {
@@ -113,11 +113,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1797189117,
-        "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
+        "lastModified": 1797333387,
+        "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
+        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
         "type": "github"
       },
       "original": {
@@ -149,11 +149,11 @@
         "nixpkgs-darwin-x64": "nixpkgs-darwin-x64"
       },
       "locked": {
-        "lastModified": 1797342410,
-        "narHash": "sha256-ID40Uzw7fquq3li3w9s9Yb/sNjQa/Q4LDAqu7kSBY24=",
+        "lastModified": 1797431838,
+        "narHash": "sha256-agzibTeMafvUL0L/GUukBpC0FdX/BpVNvnXsvycV3/o=",
         "owner": "earendil-works",
         "repo": "pi",
-        "rev": "7bd133597a9102771b2e3a2f5802f5169c783bde",
+        "rev": "f47b24b8b015c9c7c7387425cb863da1becd7cd6",
         "type": "github"
       },
       "original": {
